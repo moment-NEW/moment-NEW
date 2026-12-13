@@ -6,6 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Loading+HDU+Student+Profile...;Developing+RoboMaster+Sentry...;Learning+ROS2+and+Kalman;Marathon+on+Linux+Kernel..." alt="Typing SVG" />
 </p>
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moment-NEW&layout=compact&langs_count=8&hide_border=true)
 
 - 📧 Email: cghdudu@qq.com
 - 💬 愿意交流关于 RM 算法、嵌入式或 Linux 的任何话题。/Willing to share or learning anything about linux,robomaster and embedded.
